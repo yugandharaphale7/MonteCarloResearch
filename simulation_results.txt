@@ -1,0 +1,74 @@
+﻿
+── Experiment 1: Low Volatility ─────────────────────
+  Saved figures/fig1_low_vol_paths.png
+  Saved figures/fig2_low_vol_dist.png
+  σ=0.05 | Mean=$108.29 | Std=$5.34 | UI=0.0493
+
+── Experiment 2: Moderate Volatility ────────────────
+  Saved figures/fig3_mod_vol_paths.png
+  Saved figures/fig4_mod_vol_dist.png
+  σ=0.2 | Mean=$108.93 | Std=$21.26 | UI=0.1952
+
+── Experiment 3: High Volatility ────────────────────
+  Saved figures/fig5_high_vol_paths.png
+  Saved figures/fig6_high_vol_dist.png
+  σ=0.4 | Mean=$110.16 | Std=$44.36 | UI=0.4027
+
+── Experiment 4: Market Crash ───────────────────────
+  Saved figures/fig7_crash_paths.png
+  Saved figures/fig8_crash_dist.png
+  σ=0.25, λ=0.3 | Mean=$75.64 | Std=$19.66 | UI=0.2599
+
+── Experiment 5: Volatility Sweep ───────────────────
+  σ = 0.020  →  UI = 0.0203
+  σ = 0.040  →  UI = 0.0407
+  σ = 0.060  →  UI = 0.0627
+  σ = 0.080  →  UI = 0.0790
+  σ = 0.100  →  UI = 0.1098
+  σ = 0.120  →  UI = 0.1166
+  σ = 0.140  →  UI = 0.1418
+  σ = 0.160  →  UI = 0.1731
+  σ = 0.180  →  UI = 0.1880
+  σ = 0.200  →  UI = 0.1950
+  σ = 0.220  →  UI = 0.2330
+  σ = 0.240  →  UI = 0.2600
+  σ = 0.260  →  UI = 0.2787
+  σ = 0.280  →  UI = 0.2828
+  σ = 0.300  →  UI = 0.3174
+  σ = 0.320  →  UI = 0.3247
+  σ = 0.340  →  UI = 0.3491
+  σ = 0.360  →  UI = 0.3672
+  σ = 0.380  →  UI = 0.4012
+  σ = 0.400  →  UI = 0.3962
+  σ = 0.420  →  UI = 0.4372
+  σ = 0.440  →  UI = 0.5292
+  σ = 0.460  →  UI = 0.4606
+  σ = 0.480  →  UI = 0.4989
+  σ = 0.500  →  UI = 0.5625
+  σ = 0.520  →  UI = 0.5277
+  σ = 0.540  →  UI = 0.5577
+  σ = 0.560  →  UI = 0.5903
+  σ = 0.580  →  UI = 0.6220
+  σ = 0.600  →  UI = 0.5990
+
+  Linear fit:  UI = 1.0513 * σ + (-0.0018)
+  R² = 0.9905
+  Analytical slope = 1.0911
+  Saved figures/fig9_vol_uncertainty.png
+
+============================================================
+SUMMARY OF RESULTS
+============================================================
+Regime                         σ   Mean ($)    Std ($)       UI
+------------------------------------------------------------
+Low Volatility              0.05     108.29       5.34   0.0493
+Moderate Volatility         0.20     108.93      21.26   0.1952
+High Volatility             0.40     110.16      44.36   0.4027
+Market Crash                0.25      75.64      19.66   0.2599
+============================================================
+
+Volatility Sweep — Linear Fit:
+  UI = 1.0513 × σ + (-0.0018)
+  R² = 0.9905
+
+All figures saved to ./figures/
