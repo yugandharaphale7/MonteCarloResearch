@@ -5,7 +5,7 @@ Code for the simulations and historical consistency check.
 ## Run
 
     pip install -r requirements.txt
-    python monte_carlo_simulation_fixed.py
+    python monte_carlo_simulation.py
     python robustness_tests.py
     python historical_check.py
 
